@@ -1,0 +1,3 @@
+[submodule "BIRD-project-template/code"]
+	path = BIRD-project-template/code
+	url = https://github.com/DhruvaBhardwaj404/Diffusion-Policy-MTP
