@@ -10,7 +10,6 @@
 **Benchmarking and Enhancing Generalization in Imitation Based Policies**
 * **Author:** Dhruva Bhardwaj (2024JRB2063), Master of Technology in Robotics
 * **Advisor:** Prof. Rohan Paul
-* **Institution:** Center of Excellence on BIRD (Biologically Inspired Robots and Drones), Indian Institute of Technology Delhi
 * **Date:** June 2026
 
 ---
