@@ -1,0 +1,58 @@
+name: pick_image
+
+shape_meta: &shape_meta
+  obs:
+    camera_image:
+      shape: [ 3, 240, 320]
+      type: rgb
+    camera_wrist_image:
+      shape: [ 3, 240, 320]
+      type: rgb
+    robot0_eef_pos:
+      shape: [3]
+    robot0_eef_quat:
+      shape: [4]
+    robot0_eef_gpos:
+      shape: [2]
+  action:
+    shape: [7]
+
+task_name: &task_name pick
+dataset_path: &dataset_path data/custom/pick.hdf5
+abs_action: &abs_action False
+
+env_runner:
+  _target_: diffusion_policy.env_runner.pick_image_runner.PickImageRunner
+  dataset_path: *dataset_path
+  shape_meta: *shape_meta
+  n_train: 20
+  n_train_vis: 5
+  train_start_idx: 0
+  n_test: 20
+  n_test_vis: 5
+  test_start_seed: 10000
+  max_steps: ${eval:'500'}
+  n_obs_steps: ${n_obs_steps}
+  n_action_steps: ${n_action_steps}
+  render_obs_key: 'camera_image'
+  fps: 10
+  crf: 22
+  past_action: ${past_action_visible}
+  abs_action: *abs_action
+  tqdm_interval_sec: 1.0
+  n_envs: 12
+
+dataset:
+  _target_: diffusion_policy.dataset.pick_image_dataset.PickReplayImageDataset
+  shape_meta: *shape_meta
+  dataset_path: *dataset_path
+  horizon: ${horizon}
+  pad_before: ${eval:'${n_obs_steps}-1+${n_latency_steps}'}
+  pad_after: ${eval:'${n_action_steps}-1'}
+  n_obs_steps: ${dataset_obs_steps}
+  abs_action: *abs_action
+  rotation_rep: 'rotation_6d'
+  use_legacy_normalizer: False
+  use_cache: False
+  seed: 0
+  val_ratio: 0.1

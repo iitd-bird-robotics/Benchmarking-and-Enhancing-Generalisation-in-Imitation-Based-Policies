@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="block_world_table">
+  <link
+    name="base_link">
+    <contact>
+      <soft_cfm value="0.0"/>
+      <soft_erp value="0.2"/>
+  </contact>
+    <inertial>
+      <origin
+        xyz="0.626188 0.7221 0.78762"
+        rpy="0 0 0" />
+      <mass
+        value="13.023" />
+      <inertia
+        ixx="1.7505"
+        ixy="0.0002588"
+        ixz="-0.00037071"
+        iyy="3.9252"
+        iyz="0.0012951"
+        izz="3.6809" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://block_world_testbed/robot_workspace_table/meshes/research_table.obj"  />
+      </geometry>
+      <material
+        name="metal">
+        <color
+          rgba="0.5 0.5 0.5 1.00" />
+      </material>
+    </visual>
+    <collision >
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://block_world_testbed/robot_workspace_table/meshes/research_table.obj"  />
+      </geometry>
+      <contact>
+      <soft_cfm value="0.0"/>
+      <soft_erp value="0.2"/>
+  </contact>
+    </collision>
+  </link>
+  
+</robot>

@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<robot name="black_cube">
+
+<material name="silver">
+  <color rgba="1.0 1.0 1.0 1.000"/>
+</material>
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.025 0.025 0.025" rpy="0 0 0"/>
+    <mass value="0.084125"/>
+    <inertia ixx="3.505208333333328e-05" iyy="3.505208333333328e-05" izz="3.505208333333328e-05" ixy="1.3552527156068805e-20" iyz="1.3552527156068805e-20" ixz="1.3552527156068805e-20"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/black_cube.obj" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/black_cube.obj" scale="0.001 0.001 0.001"/>
+    </geometry>
+     <contact>
+      <soft_cfm value="0.1"/>
+      <soft_erp value="0.2"/>
+  </contact>
+  </collision>
+</link>
+
+</robot>
