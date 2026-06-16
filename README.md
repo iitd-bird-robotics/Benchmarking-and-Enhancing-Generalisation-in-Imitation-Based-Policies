@@ -1,8 +1,8 @@
 # Benchmarking and Enhancing Generalization in Imitation Based Policies
 
 ## Repository Metadata
-**Repository Name:** `2026-major-diffusion-policy-mtp`
-**GitHub Topics:** `major-project`,`robot-learning`,`robot-arm`,`artificial-intelligence`, `dexeterous-manipulation`, `robotics`, `imitation-learning`, `diffusion-policy`, `diffusion-transformer`, `franka-panda`, `ros1`, `pybullet`, `pytorch`
+* **Repository Name:** `2026-major-diffusion-policy-mtp`
+* **GitHub Topics:** `major-project`,`robot-learning`,`robot-arm`,`artificial-intelligence`, `dexeterous-manipulation`, `robotics`, `imitation-learning`, `diffusion-policy`, `diffusion-transformer`, `franka-panda`, `ros1`, `pybullet`, `pytorch`
 
 ---
 
